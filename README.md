@@ -84,10 +84,6 @@
               <!-- MESSAGE: change this text to your real message -->
               Meri cutuu piee ka gussa to hamesha naak pe hi rehta hai hainaa guchuuu muchuuu babyyyy gurlllll, HAPPYYY PRINCESSS DAYYYY merii KHADOOSS PRINCESS💞😒!!!
 Chalo ab jldi jldi se mujhe kissiii dena ye dekh kr and mujheee bohot saara pyaar dena asli princess to mai hun na kyuki 🤗!!
-
-I LOVEEE YOUUUU SOOO MUCHHH MYYY PRINCESSSS❤️💞💖💌!!!!
-
-Once again HAPPYYY PRINCESSSS DAYYY WORLD KI SABSEE BESTTT PRINCESSS💌💘💗
             </p>
           </div>
         </div>
