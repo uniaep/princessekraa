@@ -30,14 +30,14 @@
 
     /* letter container */
     .letter-wrap{margin-top:50px;display:flex;justify-content:center}
-    .envelope{width:340px;height:400px;position:relative;perspective:1200px}
+    .envelope{width:440px;height:400px;position:relative;perspective:1200px}
 
     .env-body{position:absolute;left:0;right:0;top:40px;height:160px;background:var(--card);border-radius:12px;box-shadow:0 6px 20px rgba(128,80,120,0.12);overflow:hidden;padding:18px}
     .env-flap{position:absolute;left:0;right:0;top:0;height:80px;background:linear-gradient(180deg,#fff0f6,#ffd6ec);border-radius:12px 12px 0 0;transform-origin:top center;transition:transform .9s cubic-bezier(.2,.9,.2,1),opacity .6s}
 
     .env-flap.open{transform:rotateX(-180deg);opacity:0}
 
-    .letter{width:280px;height:400px;background:#fff;border-radius:8px;position:absolute;left:50%;transform:translateX(-50%) translateY(10px);top:60px;padding:18px;box-shadow:0 8px 30px rgba(60,20,40,0.06);transition:transform .9s cubic-bezier(.2,.9,.2,1)}
+    .letter{width:400px;height:400px;background:#fff;border-radius:8px;position:absolute;left:50%;transform:translateX(-50%) translateY(10px);top:60px;padding:18px;box-shadow:0 8px 30px rgba(60,20,40,0.06);transition:transform .9s cubic-bezier(.2,.9,.2,1)}
     .letter.hidden{transform:translateX(-50%) translateY(6px) scale(.98);opacity:0}
 
     .to{font-size:13px;color:var(--muted);margin-bottom:8px}
